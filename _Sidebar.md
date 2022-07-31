@@ -2,7 +2,7 @@
 
 **Wiki**
 
-* [<span style="font-size: 200%; color: red;">Home</span>](https://github.com/devopsor/javascript-es5-tutorials/wiki)
+* [<span style="font-size: 18px; color: red;">Home</span>](https://github.com/devopsor/javascript-es5-tutorials/wiki)
 
 **Getting Started**
 
