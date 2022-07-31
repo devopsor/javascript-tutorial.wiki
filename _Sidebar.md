@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home][https://github.com/devopsor/javascript-es5-tutorials/wiki]
+* [Home](https://github.com/devopsor/javascript-es5-tutorials/wiki)
 
 **Getting Started**
 
